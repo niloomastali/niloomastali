@@ -7,7 +7,7 @@
 ## 👩‍💻 About Me
 
 - 🎓 M.Sc. Computer Software Engineering (ML & AI) — Ale-Taha Institute, Tehran
-- 🔬 My thesis: **Heart Disease Prediction using ML + Fuzzy Logic** (87% accuracy!)
+- 🔬 My thesis: **Heart Disease Prediction using ML + Fuzzy Logic** 
 - 🌱 Currently expanding my skills in Deep Learning and NLP
 - 🔍 Looking for an **ML/Data Science Internship** in Austria
 - 💬 Ask me about: Python, Scikit-learn, PySpark, Fuzzy Logic
